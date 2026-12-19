@@ -34,3 +34,10 @@ Upgrade to **LLM API Cost, Latency & Prompt-Routing Pro Toolkit v1.0 ($19, insta
 Get the Pro Toolkit ($19): https://soldevtools.sell.app/product/llm-api-cost-latency-prompt-routing-pro-toolkit-v10
 
 All tools: https://soldevtools.sell.app
+
+## More Free Offline Tools
+
+- Free browser calculators: https://tlf2232003-lgtm.github.io/dev-finance-tools/
+- pdf-invoice-csv-lite (PyPI): https://pypi.org/project/pdf-invoice-csv-lite/ — offline PDF invoices/receipts to CSV
+- Open-source MIT repos: https://github.com/tlf2232003-lgtm/pdf-invoice-csv-lite · https://github.com/tlf2232003-lgtm/llm-cost-auditor-lite · https://github.com/tlf2232003-lgtm/sol-fee-inspector · https://github.com/tlf2232003-lgtm/tablesnap-chrome-extension
+- Pro automation toolkits: https://soldevtools.sell.app
