@@ -25,5 +25,12 @@ OPENAI_API_KEY=... python3 llm_cost_auditor.py bench --url https://api.openai.co
 python3 -m unittest test_llm_cost_auditor.py -v
 ```
 
-## More Developer Tools
-Browse our Pro Toolkits (instant download, USDC/SOL accepted): https://soldevtools.sell.app
+## Need Smart-Routing Savings Simulation & Interactive FinOps Dashboards?
+Upgrade to **LLM API Cost, Latency & Prompt-Routing Pro Toolkit v1.0 ($19, instant download, USDC/SOL accepted)**:
+- Multi-model Smart-Routing & Prompt-Caching ROI Simulator (projects 30–70% monthly API savings from your real logs)
+- Self-contained dark-mode interactive HTML FinOps Dashboard (SVG charts + route-level cost drivers)
+- Ready-to-run 150-call multi-model sample dataset + offline unit test suite
+
+Get the Pro Toolkit ($19): https://soldevtools.sell.app/product/llm-api-cost-latency-prompt-routing-pro-toolkit-v10
+
+All tools: https://soldevtools.sell.app
